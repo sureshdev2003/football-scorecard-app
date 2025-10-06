@@ -1,0 +1,58 @@
+.back-btn {
+  height: 35px;
+  width: 35px;
+  background: #ffffffff;
+  cursor: pointer;
+}
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+.background {
+  background-color:#ffffffff;
+  height: 100vh;
+}
+
+.tabs button {
+  padding: 10px 20px;
+  margin: 0 10px;
+  border: none;
+  background-color:lightgray;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.tabs button.active {
+  background-color: blue;
+  color:#ffffffff;
+}
+
+.horizontal {
+  display: flex;
+  justify-content: center;
+}
+
+.textboxs {
+  width: 300px;
+  margin: 0 20px;
+}
+
+.inputs input {
+  display: block;
+  margin: 7px 0;
+  padding: 8px;
+  border: 1px solid blue;
+  border-radius: 5px;
+  width: 100%;
+  outline: none;
+}
+
+.text-button {
+  padding: 15px 30px;
+  background-color: blue;
+  color:#ffffffff;
+  border: none;
+  cursor: pointer;
+}

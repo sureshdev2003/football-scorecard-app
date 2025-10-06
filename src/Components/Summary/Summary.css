@@ -1,0 +1,102 @@
+.summary {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffffff;
+  height: 100vh;
+}
+.header-img {
+  display: flex;
+
+  margin-top: 40px;
+}
+.home-icon {
+  height: 50px;
+  width: 50px;               
+  cursor: pointer;
+}
+.download-icon {
+  height: 50px;
+  width: 50px;
+  margin-left: 40px;
+  cursor: pointer;
+}
+.summary-title {
+  font-weight: 600;
+  font-size: 40px;
+  color: blue;
+}
+.teams {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+.teams h1 {
+  font-size: 40px;
+  font-weight: 600;
+  color: blue;
+  text-align: center;
+}
+.teams h1 span {
+  color: black;
+  display: flex;
+  justify-content: center;
+}
+h2 {
+  font-size: 30px;
+}
+.toss-summary {
+  font-size: 15px;
+  font-weight: 400;
+  margin-top: 20px;
+  color: gray;
+}
+.summary-team1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.summary-team1 h5 {
+  font-weight: 600;
+  font-size: 30px;
+  color: blue;
+}
+.summary-team1 ul li {
+  font-weight: 300;
+  color: rgba(61, 63, 61, 0.938);
+  font-size: 20px;
+  list-style: none;
+}
+.summary-team2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.summary-team2 h5 {
+  font-weight: 600;
+  font-size: 30px;
+  color: blue;
+}
+.summary-team2 ul li {
+  font-weight: 300;
+  color: rgb(41, 30, 30);
+  font-size: 18px;
+  list-style: none;
+}
+/* .summary button {
+  margin-top: 60px;
+  padding: 15px 60px;
+  font-weight: 900;
+  background: blue;
+  color: white;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  transition: 0.5s;
+}
+.summary button:hover {
+  background-color: yellow;
+  color: blue;
+} */

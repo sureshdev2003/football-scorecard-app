@@ -1,0 +1,51 @@
+.alert1 {
+  position: fixed;
+  z-index: 100;
+  inset: 0px;
+  background-color: #00000090;
+}
+
+.alert {
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.alertbox {
+  height: 200px;
+  width: 350px;
+  background: linear-gradient(to right, #077eff, #204b79);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.alert-input {
+  width: 250px;
+  padding: 10px;
+  border: none;
+  margin-top: 40px;
+  border-radius: 5px;
+}
+
+.alert-input:focus {
+  outline: none;
+  font-weight: 500;
+}
+
+button {
+  margin-top: 40px;
+  padding: 15px 38px;
+  background: #204b79;
+  border: none;
+  border-radius: 5px;
+  color: #ffffff;
+  cursor: pointer;
+}

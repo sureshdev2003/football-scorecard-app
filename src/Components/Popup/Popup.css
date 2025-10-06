@@ -1,0 +1,43 @@
+.popup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+h2 {
+  font-family: sans-serif;
+}
+
+.react-responsive-modal-closeButton {
+  display: none;
+}
+.summary-btn {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.summary-btn-yes {
+  font-weight: 900;
+  background: blue;
+  color: white;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  transition: 0.5s;
+}
+.summary-btn-yes:hover {
+  background-color: yellow;
+  color: blue;
+}
+.summary-btn-no {
+  font-weight: 900;
+  background: blue;
+  color: white;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  transition: 0.5s;
+}
+.summary-btn-no:hover {
+  background-color: yellow;
+  color: blue;
+}
